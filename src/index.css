@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+.bg-primary{
+    background-color: #101A2E;
+}
+
+/* .bg-secondary{
+    background-color: #334155;
+} */
+
+/* .bg-secondary{
+    background-color: #253d63;
+} */
+.bg-secondary{
+    background-color: #0A0F1E;
+}
+
+.btn-primary{
+    background-color: #00E0C6;
+}
+
+.btn-secondary{
+    background-color: #38BDF8;
+}
+
+.text-primary{
+    color: #F1F5F9;
+}
+
+.text-secondary{
+    color: #CBD5E1;
+}
+
+header ul li{
+    @apply px-2
+}
+
+.mobile-nav {
+    @apply bg-slate-700 w-full text-center;
+}
+
+.mobile-nav li {
+    @apply w-full text-center border-b py-2 ;
+}
