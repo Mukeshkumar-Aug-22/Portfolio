@@ -10,7 +10,7 @@ import Backtotop from './components/Backtotop'
 
 function App() {
   return (
-  <>
+  <div className='min-h-screen bg-white dark:bg-gray-900 text-black dark:text-white transition-colors duration-300'>
   <Headers>
     <Hero />
   </Headers>
@@ -22,8 +22,10 @@ function App() {
   </ScrollReveal>
   <Footer />
   <Backtotop />
-  </>
+  </div>
   )
 }
 
-export default App
+export default App;
+
+

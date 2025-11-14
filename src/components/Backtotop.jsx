@@ -38,7 +38,7 @@ const Backtotop = () => {
 
   return (
     <>
-    {scrollVisible && (<button onClick={scrollToTop} className={`fixed bottom-6 right-6 bg-amber-500 text-white p-3 rounded-full shadow-lg transition-all duration-300 hover:scale-110 ${
+    {scrollVisible && (<button onClick={scrollToTop} className={`fixed bottom-6 right-6 bg-[#00E0C6] text-black p-3 cursor-pointer rounded-full shadow-lg transition-all duration-300 hover:scale-110 ${
   scrollVisible ? 'opacity-100' : 'opacity-0 pointer-events-none'
 }`}
 ><ChevronDoubleUpIcon className='h-6 w-6'/></button>)}
