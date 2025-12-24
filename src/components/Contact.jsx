@@ -12,7 +12,7 @@ const Contact = () => {
             href: "mailto:mukeshkumarmk2208@gamil.com",
             icons: <img src={Email} className='w-10 h-10'/>,
             title: "Email",
-            value: "mukeshkumarmk2208@gamil.com",
+            value: "mukeshkumarmk2208@gmail.com",
         },
 
         {
