@@ -7,6 +7,7 @@ import ScrollReveal from './components/ScrollReveal'
 import Contact from './components/Contact'
 import Footer from './components/Footer'
 import Backtotop from './components/Backtotop'
+import ProjectSection from './components/Project'
 
 function App() {
   return (
@@ -18,6 +19,9 @@ function App() {
     <Aboutsection />
   </ScrollReveal>
   <ScrollReveal>
+    <ProjectSection />
+  </ScrollReveal>
+  <ScrollReveal>
     <Contact />
   </ScrollReveal>
   <Footer />
@@ -27,5 +31,3 @@ function App() {
 }
 
 export default App;
-
-
