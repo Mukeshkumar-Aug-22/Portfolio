@@ -8,10 +8,13 @@ import Contact from './components/Contact'
 import Footer from './components/Footer'
 import Backtotop from './components/Backtotop'
 import ProjectSection from './components/Project'
+import Certificates from './components/Certificates'
+import CustomCursor from './components/CustomCursor'
 
 function App() {
   return (
   <>
+  <CustomCursor />
   <Headers>
     <Hero />
   </Headers>
@@ -20,6 +23,9 @@ function App() {
   </ScrollReveal>
   <ScrollReveal>
     <ProjectSection />
+  </ScrollReveal>
+  <ScrollReveal>
+    <Certificates />
   </ScrollReveal>
   <ScrollReveal>
     <Contact />

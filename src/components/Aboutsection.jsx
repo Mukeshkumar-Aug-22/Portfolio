@@ -93,7 +93,7 @@ const Aboutsection = () => {
       <div className="w-full max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-10">
         <div className="flex flex-col md:flex-row md:items-center md:justify-between mb-6">
           <div>
-            <h2 className="text-2xl md:text-3xl font-extrabold text-[#00E0C6]">
+            <h2 className="text-2xl md:text-3xl font-extrabold text-white">
               Tech Stack & Skills
             </h2>
             <p className="text-[#A5B3C7] mt-1 max-w-xl text-sm">

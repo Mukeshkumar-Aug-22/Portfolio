@@ -42,3 +42,19 @@ header ul li{
 .mobile-nav li {
     @apply w-full text-center border-b py-2 ;
 }
+
+* {
+  cursor: none !important;
+}
+
+/* But keep it visible on form inputs for usability */
+input, textarea, select {
+  cursor: text !important;
+}
+
+/* Fallback for touch devices - restore normal cursor */
+@media (pointer: coarse) {
+  * {
+    cursor: auto !important;
+  }
+}

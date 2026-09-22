@@ -53,8 +53,9 @@ const Headers = ({ children }) => {
     { id: 'home', label: 'Home' },
     { id: 'about', label: 'Skills' },
     { id: 'project', label: 'Projects' },
+    { id: 'certificates', label: 'Certificates' },
     { id: 'contact', label: 'Contact' },
-    { id: 'footer', label: 'Footer' },
+    // { id: 'footer', label: 'Footer' },
   ]
 
   return (
