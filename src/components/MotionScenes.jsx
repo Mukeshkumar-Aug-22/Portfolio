@@ -15,7 +15,7 @@ export default function MotionScenes() {
     <>
       <section className="scene" id="home" ref={home} style={{ height: '320vh' }}>
         <div className="pin" id="p1">
-          <h1 id="title" ref={title}>Frontend and MERN stack developer</h1>
+          <h1 id="title" ref={title}>Frontend and MERN Stack Developer</h1>
           <div className="behind" id="behind" ref={behind}>
             <h2>Behind the build.</h2>
             <p>The tools I use to take an idea from a component to a finished web app.</p>
