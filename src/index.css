@@ -210,3 +210,11 @@ li{cursor:pointer}li:hover{opacity:.65}#skip{position:absolute;right:4%;bottom:2
 @media (max-width:379px){
   .dl{display:none}
 }
+
+
+@media (max-width:700px){
+  #motion{margin-top:-56px}
+  .devs{top:80px}
+  .hero-pause{bottom:10px}
+}
+
