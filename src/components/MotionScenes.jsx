@@ -26,7 +26,7 @@ export default function MotionScenes() {
         </div>
       </section>
 
-      <section className="scene" id="motion" ref={motion} style={{ height: '400vh' }}>
+      <section className="scene" id="motion" ref={motion} style={{ height: '260vh' }}>
         <div className="pin">
           <ul className="devs">
             {AREAS.map(({ name }, i) => (

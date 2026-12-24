@@ -218,3 +218,18 @@ li{cursor:pointer}li:hover{opacity:.65}#skip{position:absolute;right:4%;bottom:2
   .hero-pause{bottom:10px}
 }
 
+
+
+/* Skills: stays on screen while scrolling */
+.sec.skills-pin{box-sizing:border-box;padding-top:110px;padding-bottom:20px}
+.skills-pin h2{margin-bottom:32px}
+.skills-pin .tabs button{font-size:clamp(32px,min(5vw,8vh),72px)}
+
+@media (max-width:700px){
+  .sec.skills-pin{padding-top:90px;padding-bottom:12px}
+  .skills-pin h2{margin-bottom:12px}
+  .skills-pin .split{gap:16px}
+  .skills-pin .tabs button{font-size:26px}
+  .skills-pin #grid{grid-template-columns:repeat(4,1fr);gap:8px}
+  .skills-pin .tile{font-size:10px;gap:6px;text-align:center}
+}
