@@ -65,7 +65,7 @@ export default function Skills() {
   };
 
   return (
-    <section className="scene" id="skills" ref={section} style={{ height: '300vh' }}>
+    <section className="scene" id="skills" ref={section} style={{ height: '260vh' }}>
       <div className="pin sec skills-pin">
         <h2>Skills</h2>
         <div className="split">
