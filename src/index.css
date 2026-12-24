@@ -177,3 +177,36 @@ li{cursor:pointer}li:hover{opacity:.65}#skip{position:absolute;right:4%;bottom:2
   nav span{gap:10px;font-size:11px}
   nav > .resume{padding:0 12px;font-size:11px}
 }
+
+
+.burger{display:none}
+.dl{font-style:normal}
+
+@media (max-width:700px){
+  /* Navbar with menu button */
+  nav{left:3%;right:3%;padding:10px;gap:8px}
+  .brand strong{font-size:14px}
+  nav > .resume{margin:0 0 0 auto;padding:7px 10px;font-size:12px;gap:4px}
+  .burger{display:block;border:0;background:none;color:#0c0c0e;font-size:20px;line-height:24px;padding:2px 4px;cursor:pointer}
+  nav span.links.open{display:flex;flex-direction:column;gap:14px;position:absolute;top:calc(100% + 8px);left:0;right:0;padding:20px 24px;background:#fff;border:1px solid #0001;border-radius:24px;box-shadow:0 14px 30px #0000001f;font-size:16px}
+
+  /* Header and tech stack */
+  .pin{height:100svh}
+  #home{height:240vh !important}
+  #title{z-index:19}
+  .devs{top:92px}
+  .stack{bottom:64px}
+  .controls{bottom:12px}
+
+  /* Less space between sections */
+  .sec{padding:40px 6% 12px}
+  .sec h2{margin-bottom:20px}
+  .proj{margin-bottom:20px;padding:20px;min-height:0}
+  .proj:last-of-type{margin-bottom:0}
+  .deck{padding:8px 0}
+  #contact{min-height:0;padding:44px 6% 40px}
+}
+
+@media (max-width:379px){
+  .dl{display:none}
+}

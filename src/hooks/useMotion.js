@@ -22,7 +22,7 @@ const SHAPES = [
     const r = u * (outer ? 0.47 : 0.27);
     return [Math.cos(a) * r, Math.sin(a) * r, (a * 180) / Math.PI + 90, 0, (outer ? 0.64 : 0.46) * z, 1];
   },
-  // Grids
+  // Grids: 5 columns x 4 rows
   (i, t, u, z) => [((i % 5) - 2) * u * 0.2, (Math.floor(i / 5) - 1.5) * u * 0.24, 0, 0, 0.72 * z, i < 20 ? 1 : 0],
   // Rolls
   (i, t, u, z) => {
@@ -80,15 +80,18 @@ export default function useMotion() {
 
       const w = innerWidth;
       const h = innerHeight;
-      const m = w < 700;
+      const m = w <= 700;
       const p = progress(home.current);
       const pop = Math.sin(clamp(p / 0.45) * Math.PI);
       const k = ease(clamp((p - 0.45) / 0.4));
 
+      // Header cards
       heroCards.current.forEach((el, i) => {
-        const a = (i / N) * 6.283 + t + p * 4;
+        const a = (i / N) * TAU + t + p * 4;
         const R = 1 + pop * 0.45;
-        const ring = [Math.cos(a) * w * 0.38 * R, Math.sin(a) * h * 0.34 * R, Math.sin(a + i) * 18, Math.cos(a) * 25, 1 + pop * 0.25, 1];
+        const ring = m
+          ? [Math.cos(a) * w * 0.43 * R, Math.sin(a) * w * 0.5 * R, Math.sin(a + i) * 22, Math.cos(a) * 25, (1.2 + 0.35 * Math.sin(a - 2.2)) * (1 + pop * 0.2), 1]
+          : [Math.cos(a) * w * 0.38 * R, Math.sin(a) * h * 0.34 * R, Math.sin(a + i) * 18, Math.cos(a) * 25, 1 + pop * 0.25, 1];
         const wall = [
           (m ? 0 : -w * 0.25) + ((i % 4) - 1.5) * (m ? 76 : 126) + (Math.floor(i / 4) % 2) * 30,
           (Math.floor(i / 4) - 1.5) * (m ? 90 : 146) - (i % 4) * 24 - (m ? h * 0.14 : 0),
@@ -105,13 +108,13 @@ export default function useMotion() {
       const area = Math.min(AREAS.length - 1, Math.floor(progress(motion.current) * AREAS.length));
       setActive(area);
 
-      // Size and centre of the animation
+      // Size and centre of the tech stack animation
       const q = modeRef.current < 0 ? area : modeRef.current;
-      const size = m ? Math.min(w * 0.82, h * 0.42) : Math.min(w * 0.42, h * 0.64);
-      const u = area === 0 ? size * 0.75 : size; // smaller for Web Development
+      const size = m ? Math.min(w * 0.95, h * 0.45) : Math.min(w * 0.42, h * 0.64);
+      const u = area === 0 && !m ? size * 0.75 : size; // smaller for Web on laptop
       const z = u / (m ? 420 : 500);
       const cx = m ? 0 : w * 0.23;
-      const cy = m ? h * 0.14 : -h * 0.04;
+      const cy = m ? 65 : -h * 0.04;
 
       listCards.current.forEach((el, i) => {
         const [x, y, ...rest] = SHAPES[q](i, t, u, z);
