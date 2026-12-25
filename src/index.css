@@ -233,3 +233,137 @@ li{cursor:pointer}li:hover{opacity:.65}#skip{position:absolute;right:4%;bottom:2
   .skills-pin #grid{grid-template-columns:repeat(4,1fr);gap:8px}
   .skills-pin .tile{font-size:10px;gap:6px;text-align:center}
 }
+
+
+/* Room for the extra list item and tab */
+.devs{font-size:clamp(30px,min(4.6vw,8vh),76px)}
+.skills-pin .tabs button{font-size:clamp(28px,min(5vw,7vh),68px)}
+
+@media (max-width:700px){
+  .devs{font-size:26px}
+  .skills-pin .tabs button{font-size:22px}
+}
+
+/* Navbar hide and show */
+nav{transition:transform .35s ease}
+nav.hide:not(:focus-within){transform:translateY(-160%)}
+
+/* Thin grey line between sections */
+#motion,#skills,#projects,#certs,#contact{position:relative}
+#motion::before,#skills::before,#projects::before,#certs::before,#contact::before{content:"";position:absolute;top:0;left:4.5%;right:4.5%;height:1px;background:#0000001a}
+
+/* Skills: fit all rows and remove the gap below */
+.sec.skills-pin{height:auto;padding-top:100px;padding-bottom:32px}
+.skills-pin h2{font-size:clamp(36px,min(6vw,11vh),80px);margin-bottom:24px}
+.skills-pin .tile{aspect-ratio:auto;height:min(180px,19vh);gap:8px}
+.skills-pin .tile svg{width:auto;height:min(64px,7vh)}
+
+@media (max-width:700px){
+  .sec.skills-pin{padding-top:80px;padding-bottom:24px}
+  .skills-pin .tile{height:min(90px,11vh);gap:4px}
+  .skills-pin .tile svg{height:min(32px,4vh)}
+}
+
+
+
+/* Intro */
+.intro{position:fixed;inset:0;z-index:100;display:grid;place-items:center;background:#fff;animation:intro-out .5s 1.7s forwards}
+.intro-logo{display:flex;justify-content:center;align-items:center;width:84px;height:84px;border-radius:20px;background:#0c0c0e;color:#fff;font-size:34px;font-weight:800;overflow:hidden;animation:logo-in .7s cubic-bezier(.3,1.6,.5,1) both,logo-out .5s 1.6s ease-in forwards}
+.intro-logo span{animation:letter-in .5s .6s both}.intro-logo span+span{animation-delay:.8s}
+@keyframes logo-in{from{transform:scale(.1) rotate(-90deg)}}
+@keyframes logo-out{to{transform:scale(3);opacity:0}}
+@keyframes letter-in{from{opacity:0;transform:translateY(40px)}}
+@keyframes intro-out{to{opacity:0;visibility:hidden}}
+
+/* What I know */
+.know{position:absolute;z-index:2;top:120px;left:8%;right:8%;text-align:center;opacity:0;pointer-events:none}
+.know h2{font-size:clamp(32px,5vw,70px)}
+.know p{max-width:640px;margin:12px auto 0}
+
+/* Projects: bubble in, less space */
+#projects.sec{padding-top:56px}
+#projects .proj{position:relative;top:0;margin-bottom:24px;opacity:0}
+#projects .proj.pop{opacity:1;animation:bubble .7s cubic-bezier(.3,1.5,.5,1) both}
+@keyframes bubble{from{opacity:0;transform:scale(.6)}}
+
+/* Footer */
+#footer{background:#111114;color:#fff;padding:72px 4.5% 28px;overflow:hidden}
+.foot-top{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:32px}
+.foot-top h3{margin:0 0 16px;max-width:14em;font-size:clamp(22px,2.4vw,36px);line-height:1.2;letter-spacing:-.03em}
+.foot-top small{display:block;margin-bottom:12px;color:#8a8a90}
+.foot-top a{display:block;margin-bottom:8px;font-size:14px}.foot-top a:hover,.foot-bottom a:hover{color:#7d96ff}
+.status{color:#b5b5bb}.status::before{content:"● ";color:#2fbf71}
+.big{display:flex;justify-content:center;margin:56px 0 32px;font-size:13vw;letter-spacing:-.04em;cursor:default}
+.big span{display:inline-block;opacity:0;transform:translateY(60%) scale(.4)}
+.big.in span{opacity:1;transform:none;transition:opacity .4s calc(var(--i)*60ms),transform .6s cubic-bezier(.3,1.8,.5,1) calc(var(--i)*60ms)}
+.big b{display:inline-block;font-weight:800;transition:transform .3s cubic-bezier(.3,1.8,.5,1),color .3s}
+.big span:hover b{color:hsl(var(--h) 90% 65%);transform:translateY(-10%) scale(1.08)}
+.foot-bottom{display:flex;justify-content:space-between;border-top:1px solid #ffffff1f;padding-top:20px;font-size:13px}
+#top{background:#fff;border-radius:30px;padding:6px 14px;box-shadow:0 6px 20px #0002}
+
+@media (max-width:700px){
+  #home{height:360vh !important}
+  .know{top:90px}
+  .know p{font-size:14px}
+  #projects.sec{padding-top:32px}
+  .foot-top{grid-template-columns:1fr 1fr}
+  .foot-top>div:first-child{grid-column:1/-1}
+}
+
+@media (prefers-reduced-motion:reduce){
+  .intro{display:none}
+  #projects .proj.pop{animation:none}
+}
+
+
+
+/* Skills toolkit */
+.tk{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:6%;padding:80px 6% 24px;box-sizing:border-box}
+.tk-stage{display:flex;justify-content:center;perspective:1000px}
+.tk-window{width:min(380px,100%);background:#f5f5f7;border:9px solid #0c0c0e;border-radius:32px;overflow:hidden;box-shadow:0 30px 60px #0002;transform:rotateY(8deg);animation:tk-turn .6s cubic-bezier(.3,1.3,.5,1)}
+.tk-bar{background:#0c0c0e;color:#fff;text-align:center;font-size:13px;font-weight:600;padding:2px 0 10px}
+.tk-body{padding:18px;min-height:360px}.tk-body h3{margin:0 0 14px;font-size:24px;letter-spacing:-.03em}
+.tk-row{display:flex;align-items:center;gap:12px;margin-bottom:10px;animation:tk-row .5s var(--d) both}
+.tk-icon{flex:none;display:grid;place-items:center;width:44px;height:44px;border-radius:11px}.tk-icon svg{width:24px;height:24px}
+.tk-row b,.tk-row small{display:block;line-height:1.3}.tk-row b{font-size:15px}.tk-row small{font-size:12px;color:#6b6b72}
+.tk-side h2{font-size:clamp(30px,4vw,64px);margin-bottom:28px}
+.tk-item button{display:flex;align-items:center;gap:18px;border:0;background:none;padding:3px 0;font:600 clamp(26px,3vw,48px)/1.2 Manrope,system-ui,sans-serif;letter-spacing:-.04em;color:#8a8a90;cursor:pointer;transition:color .3s}
+.tk-item i{font-style:normal;font-size:12px;letter-spacing:0;border:1px solid currentColor;border-radius:20px;padding:0 10px}
+.tk-item.on button{color:#0c0c0e}
+.tk-item p{margin:4px 0 10px;max-width:30em;animation:tk-row .4s both}
+@keyframes tk-turn{from{opacity:0;transform:rotateY(-35deg) scale(.9)}}
+@keyframes tk-row{from{opacity:0;transform:translateX(-20px)}}
+
+@media (max-width:700px){
+  .tk{display:flex;flex-direction:column;justify-content:center;gap:14px;height:100svh;padding:68px 24px 12px}
+  .tk-stage,.tk-side{width:100%}
+  .tk-window{width:min(310px,100%);border-width:6px;border-radius:24px;transform:none}
+  .tk-body{padding:10px 14px;min-height:250px}.tk-body h3{font-size:18px;margin-bottom:8px}
+  .tk-row{margin-bottom:5px}.tk-icon{width:34px;height:34px;border-radius:9px}.tk-icon svg{width:19px;height:19px}
+  .tk-row b{font-size:13px}.tk-row small{font-size:11px}
+  .tk-side h2{font-size:24px;margin-bottom:8px}
+  .tk-item button{font-size:22px;padding:1px 0}
+  .tk-item p{font-size:13px;margin:2px 0 4px}
+}
+
+
+/* ---------------------------------------------------------------------------------------------------------------- */
+
+
+/* What I know: always above the cards, thick and tight */
+.know{z-index:15}
+.know p{font-weight:800;letter-spacing:-.035em;color:#0c0c0e}
+
+
+/* What I know: slightly higher, room for the longer sentence */
+.know{top:96px}
+.know p{max-width:760px}
+
+@media (max-width:700px){
+  .know{top:78px}
+  .know p{font-size:13px}
+}
+
+
+/* ← add here: change only this number for both lists */
+:root{--step:30vh}

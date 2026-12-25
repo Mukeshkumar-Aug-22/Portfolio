@@ -5,7 +5,7 @@ import MotionSelect from './MotionSelect';
 
 export default function MotionScenes() {
   const {
-    heroCards, listCards, home, title, behind, motion,
+    heroCards, listCards, home, title, know, behind, motion,
     active, mode, paused, togglePause, chooseMode, chooseArea,
   } = useMotion();
 
@@ -13,9 +13,13 @@ export default function MotionScenes() {
 
   return (
     <>
-      <section className="scene" id="home" ref={home} style={{ height: '320vh' }}>
+      <section className="scene" id="home" ref={home} style={{ height: '250vh' }}>
         <div className="pin" id="p1">
           <h1 id="title" ref={title}>Frontend and MERN Stack Developer</h1>
+          <div className="know" ref={know}>
+            <h2>What I know</h2>
+            <p>I build web apps with React, Node.js, Express and MongoDB, add live updates with Socket.io, and connect AI through the Gemini and OpenAI APIs. I focus on clean, responsive layouts, secure sign-in with JWT and REST APIs that work smoothly on phones and laptops.</p>
+          </div>
           <div className="behind" id="behind" ref={behind}>
             <h2>Behind the build.</h2>
             <p>The tools I use to take an idea from a component to a finished web app.</p>
@@ -26,7 +30,7 @@ export default function MotionScenes() {
         </div>
       </section>
 
-      <section className="scene" id="motion" ref={motion} style={{ height: '260vh' }}>
+      <section className="scene" id="motion" ref={motion} style={{ height: 'calc(100vh + 5 * var(--step, 30vh))' }}>
         <div className="pin">
           <ul className="devs">
             {AREAS.map(({ name }, i) => (

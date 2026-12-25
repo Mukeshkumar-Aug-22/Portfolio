@@ -14,3 +14,6 @@ export default function SkillFace({ skill: [name, path] }) {
     </>
   );
 }
+
+
+

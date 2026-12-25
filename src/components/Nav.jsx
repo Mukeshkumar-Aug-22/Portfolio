@@ -7,7 +7,19 @@ const LINKS = [
 
 export default function Nav() {
   const [open, setOpen] = useState(false);
+  const [hidden, setHidden] = useState(false);
   const navRef = useRef(null);
+
+  useEffect(() => {
+    let last = window.scrollY;
+    const onScroll = () => {
+      const y = window.scrollY;
+      if (y !== last) setHidden(y > last && y > 80);
+      last = y;
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
+  }, []);
 
   useEffect(() => {
     if (!open) return;
@@ -19,7 +31,7 @@ export default function Nav() {
   }, [open]);
 
   return (
-    <nav ref={navRef}>
+    <nav ref={navRef} className={hidden && !open ? 'hide' : ''}>
       <a href="#home" className="brand" onClick={() => setOpen(false)}>
         <b className="logo" aria-hidden="true">MK</b>
         <strong>Mukeshkumar P</strong>

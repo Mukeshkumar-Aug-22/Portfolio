@@ -1,0 +1,71 @@
+.pj{display:grid;grid-template-columns:1.35fr 1fr;gap:6%;align-items:center;padding:40px 0;border-top:1px solid #0000001a}
+.pj:nth-of-type(even){grid-template-columns:1fr 1.35fr}.pj:nth-of-type(even) .pj-panel{order:2}
+.pj-panel{position:relative;height:460px;min-width:0;border-radius:28px;overflow:hidden;perspective:900px;color:#fff}
+.pj-panel.deal{background:radial-gradient(circle at 50% 45%,#5b3fe0,#150c3d 70%)}
+.pj-panel.chat{background:radial-gradient(circle at 50% 45%,#0e8a68,#04251d 72%)}
+.pj-panel.shop{background:radial-gradient(circle at 50% 35%,#ff8a4c,#a8230f 80%)}
+.pj-scene{position:absolute;inset:0;transition:transform .25s;--r:150px}
+.pj-scene button{font:600 14px Manrope,system-ui,sans-serif;border:0;cursor:pointer}
+.pj-hint{position:absolute;left:12px;right:12px;bottom:16px;text-align:center;font-size:13px;opacity:.8}
+
+/* FlashDeal: price race */
+.pj-race{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;align-items:center;padding:20px}
+.pj-picks{display:flex;gap:12px}.pj-scene .pj-picks button{width:56px;height:56px;border-radius:18px;background:#ffffff1f;font-size:28px;transition:transform .3s,background .3s}.pj-scene .pj-picks button[aria-pressed=true]{background:#fff;transform:translateY(-4px) scale(1.12)}
+.pj-lanes{width:100%;display:grid;gap:14px}
+.pj-lane{position:relative;display:flex;align-items:center;gap:10px}.pj-lane small{width:48px;font-size:12px}
+.pj-track{flex:1;height:52px;border-radius:30px;background:#ffffff14;position:relative}
+.pj-runner{position:absolute;left:0;top:0;height:100%;width:var(--to);min-width:128px;display:flex;justify-content:flex-end;align-items:center;gap:8px;padding:0 6px;box-sizing:border-box;border-radius:30px;background:linear-gradient(90deg,#6d4dff00,#8f7bff);font-size:28px;animation:pj-run 1.4s cubic-bezier(.2,.8,.2,1) both}
+.pj-runner b{font-size:14px;background:#fff;color:#150c3d;border-radius:20px;padding:5px 10px}
+.win .pj-runner{background:linear-gradient(90deg,#ffd15c00,#ffd15c)}
+.pj-crown{position:absolute;right:2px;top:-16px;font-size:26px;animation:pj-appear .5s 1.4s both}
+.pj-save{position:relative;justify-self:center;margin-top:4px;font-size:24px;font-weight:800;color:#ffd15c;animation:pj-appear .5s 1.4s both}
+.pj-save i{position:absolute;left:50%;top:50%;width:7px;height:7px;border-radius:50%;opacity:0;animation:pj-burst .8s 1.45s ease-out}
+.pj-scene .pj-go{background:#fff;color:#150c3d;border-radius:30px;padding:10px 26px}
+
+/* Chat: two users */
+.pj-duo{position:absolute;inset:0;display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:22px}
+.pj-mobile{display:flex;flex-direction:column;min-width:0;min-height:0;background:#f3f6f5;color:#0c0c0e;border:6px solid #000;border-radius:28px;overflow:hidden}
+.pj-name{display:flex;align-items:center;gap:8px;padding:8px 12px;background:#fff;font-weight:800;font-size:13px}.pj-name i{width:9px;height:9px;border-radius:50%;background:#2fbf71}
+.pj-msgs{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;padding:8px;overflow:hidden;font-size:13px}
+.pj-msgs div{max-width:85%;padding:6px 11px;border-radius:14px;overflow-wrap:anywhere;animation:pj-appear .4s both}.pj-msgs .out{align-self:flex-end;background:#0e8a68;color:#fff;border-bottom-right-radius:4px}.pj-msgs .in{align-self:flex-start;background:#fff;border-bottom-left-radius:4px;animation-delay:.25s}
+.pj-write{display:flex;gap:4px;padding:6px;background:#fff}.pj-write input{flex:1;min-width:0;border:0;border-radius:20px;background:#eef0f0;padding:7px 10px;font:16px Manrope,system-ui,sans-serif}
+.pj-scene .pj-write button{width:34px;height:34px;flex:none;border-radius:50%;background:#0e8a68;color:#fff}
+
+/* Shop: products drop into the bag */
+.pj-scene .pj-item{position:absolute;top:12%;width:27%;height:150px;border-radius:22px;background:#fff;color:#2a0d05;animation:pj-float 3.5s ease-in-out infinite}
+.pj-item span{display:block;font-size:54px}
+.pj-drop{position:absolute;margin-left:-28px;font-size:56px;animation:pj-drop .7s cubic-bezier(.5,-.3,.7,1) forwards;pointer-events:none}
+.pj-bag{position:absolute;left:50%;bottom:46px;translate:-50%;text-align:center;font-size:84px;line-height:1}
+.pj-bag>div{animation:pj-pop .4s .6s both}.pj-bag b{display:block;font-size:30px;margin-top:8px}
+
+@keyframes pj-float{50%{translate:0 -14px}}
+@keyframes pj-run{from{width:128px}}
+@keyframes pj-appear{from{opacity:0;transform:translateY(10px) scale(.6)}}
+@keyframes pj-burst{from{opacity:1;transform:rotate(var(--r)) translate(20px)}to{opacity:0;transform:rotate(var(--r)) translate(110px)}}
+@keyframes pj-pop{50%{scale:1.35}}
+@keyframes pj-drop{to{left:50%;top:66%;scale:.2;opacity:0;rotate:200deg}}
+.pj-info small{font-size:14px}.pj-info h3{margin:18px 0;font-size:clamp(36px,4.6vw,72px);line-height:1;letter-spacing:-.045em}
+.pj-lead{font-size:19px;font-weight:700;margin:0 0 20px}
+.pj-point{display:flex;align-items:center;gap:14px;padding:12px 0;border-top:1px solid #0000001a;font-size:14px}.pj-point svg{flex:none;width:18px;height:18px}
+.pj-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.pj-chip{display:flex;align-items:center;gap:8px;border:1px solid #0002;border-radius:30px;padding:5px 14px 5px 8px;font-size:13px}
+.pj-chip i{display:grid;place-items:center;width:22px;height:22px;border-radius:6px}.pj-chip svg{width:14px;height:14px}
+.pj-tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}.pj-card .pj-tabs button{background:#e4e4e8;color:#0c0c0e}.pj-card .pj-tabs button[aria-pressed=true]{background:#0c0c0e;color:#fff}
+.pj-store{display:flex;align-items:center;gap:10px;background:#fff;border:2px solid transparent;border-radius:12px;padding:10px 12px;margin-top:8px;font-size:13px}.pj-store.best{border-color:#2f4bd0}
+.pj-store i,.pj-bar{flex:1;height:10px;border-radius:8px;background:#e4e4f5;overflow:hidden}
+.pj-store u,.pj-bar u{display:block;height:100%;background:#2f4bd0;transition:width .5s}
+.pj-log{display:flex;flex-direction:column;justify-content:flex-end;gap:8px;height:190px;overflow:hidden;background:#fff;border-radius:16px;padding:12px;font-size:13px}
+.pj-log div{align-self:flex-start;background:#eee;border-radius:14px;padding:6px 12px;max-width:85%;overflow-wrap:anywhere}.pj-log .me{align-self:flex-end;background:#0c0c0e;color:#fff}
+.pj-send{display:flex;gap:8px;margin-top:10px}.pj-send input{flex:1;min-width:0;border:1px solid #0002;border-radius:20px;padding:8px 14px;font:16px Manrope,system-ui,sans-serif}
+.pj-goods{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.pj-goods>div{display:grid;justify-items:center;gap:4px;background:#fff;border-radius:14px;padding:12px 4px;font-size:12px}.pj-goods span{font-size:34px}
+.pj-goods div div{display:flex;align-items:center;gap:8px}.pj-card .pj-goods button{width:26px;height:26px;padding:0}
+.pj-total{display:flex;justify-content:space-between;margin:14px 0 6px}
+@media(max-width:700px){
+  .pj,.pj:nth-of-type(even){grid-template-columns:minmax(0,1fr);gap:18px;padding:24px 0}
+  .pj:nth-of-type(even) .pj-panel{order:0}
+  .pj-panel{height:370px;border-radius:20px}.pj-panel.chat{height:540px}.pj-duo{grid-template-columns:1fr;grid-template-rows:1fr 1fr;padding:12px;gap:10px}
+  .pj-info h3{margin:8px 0}.pj-lead{font-size:16px}
+}
+@media(prefers-reduced-motion:reduce){.pj-scene *{animation-duration:.01s!important;animation-iteration-count:1!important}}
+.pj-panel.chat .pj-scene{transform:none!important} /* no tilt while typing */
