@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 
-export default function BackToTop() {
+export default function Backtotop() {
   const [show, setShow] = useState(false);
 
   useEffect(() => {
