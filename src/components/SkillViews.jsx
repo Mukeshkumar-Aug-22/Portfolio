@@ -151,3 +151,6 @@ function Assistant({ group }) {
 }
 
 export const VIEWS = [Stylesheet, Browser, Server, Assistant];
+
+
+// Finished
