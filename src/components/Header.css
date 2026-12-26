@@ -1,0 +1,377 @@
+#p1 {
+    --u: min(calc(100vw / 1344), calc(100vh / 665));
+    background: #f5f5f7
+}
+
+.hero {
+    position: absolute;
+    inset: 0;
+    z-index: 5;
+    pointer-events: none
+}
+
+.hero .hero-title {
+    position: absolute;
+    margin: 0;
+    top: max(96px, calc(104 * var(--u)));
+    transform: none;
+    width: auto;
+    font-size: calc(92 * var(--u));
+    line-height: 1.03;
+    white-space: nowrap
+}
+
+.hero .hero-title.left {
+    left: 4.8%;
+    text-align: left
+}
+
+.hero .hero-title.right {
+    left: auto;
+    right: 5.4%;
+    text-align: right
+}
+
+.intro-info {
+    position: absolute;
+    left: 50%;
+    top: calc(336 * var(--u));
+    transform: translateX(-50%);
+    width: calc(690 * var(--u))
+}
+
+.intro-info p {
+    margin: 0
+}
+
+.who {
+    font-size: calc(14 * var(--u));
+    color: #66666e
+}
+
+.who b {
+    color: #0c0c0e
+}
+
+.who i {
+    font-style: normal;
+    margin: 0 calc(8 * var(--u));
+    color: #bbb
+}
+
+.intro-info .tag {
+    margin: calc(6 * var(--u)) 0 calc(10 * var(--u));
+    padding-bottom: calc(10 * var(--u));
+    border-bottom: 1px solid #0005;
+    font-size: calc(25 * var(--u));
+    font-weight: 600;
+    letter-spacing: -.02em;
+    white-space: nowrap
+}
+
+.tag em {
+    font-style: normal;
+    font-weight: 500;
+    color: #55555e
+}
+
+.cols {
+    display: flex;
+    justify-content: space-between;
+    gap: calc(10 * var(--u));
+    font-size: calc(11 * var(--u));
+    line-height: 1.6;
+    white-space: nowrap
+}
+
+.cols b {
+    display: block;
+    font-size: calc(12.5 * var(--u))
+}
+
+.see {
+    float: right;
+    margin-top: calc(8 * var(--u));
+    font-size: calc(14 * var(--u));
+    border-bottom: 1px solid;
+    pointer-events: auto
+}
+
+.avail {
+    position: absolute;
+    right: 5.5%;
+    bottom: 16px;
+    background: #fff;
+    border: 1px solid #0001;
+    border-radius: 30px;
+    padding: 8px 16px;
+    font-size: 13px;
+    line-height: 20px
+}
+
+.avail::before {
+    content: "● ";
+    color: #14914f
+}
+
+/* 3D cards: lit face and a visible side edge */
+#p1 .card {
+    box-shadow: inset 18px 0 26px -16px #fff9, inset -20px 0 28px -16px #0005, 0 5px 0 -1px color-mix(in srgb, var(--g) 65%, #000), 0 14px 22px color-mix(in srgb, var(--g) 30%, transparent)
+}
+
+#p1 .card::before,
+#p1 .card::after {
+    transition: opacity .25s
+}
+
+/* Magical colour blur above and below the card */
+#p1 .card::before,
+#p1 .card::after {
+    content: "";
+    position: absolute;
+    left: 2%;
+    right: 2%;
+    height: 48%;
+    border-radius: 12px;
+    opacity: var(--e, 0);
+    pointer-events: none
+}
+
+#p1 .card::before {
+    bottom: 86%;
+    background: linear-gradient(to top, var(--g), #5b7cff99 35%, #e879f966 65%, transparent)
+}
+
+#p1 .card::after {
+    top: 86%;
+    background: linear-gradient(to bottom, var(--g), #22d3ee88 35%, #facc1566 65%, transparent)
+}
+
+/* Stronger text */
+#p1 .hero,
+nav .brand {
+    font-family: "Segoe UI Variable Display", "Segoe UI", Manrope, system-ui, sans-serif
+}
+
+#p1 .hero .hero-title {
+    font-weight: 600;
+    letter-spacing: -.035em;
+    color: #17171a
+}
+
+#p1 .who {
+    font-weight: 600;
+    color: #55555c
+}
+
+#p1 .who b {
+    font-weight: 900;
+    -webkit-text-stroke: .3px currentColor
+}
+
+#p1 .intro-info .tag {
+    font-weight: 700;
+    color: #17171a
+}
+
+#p1 .tag em {
+    font-weight: 600;
+    color: #5f5f66
+}
+
+#p1 .intro-info .tag {
+    border-bottom: 2px solid #0007
+}
+
+#p1 .cols {
+    font-weight: 600;
+    color: #17171a
+}
+
+#p1 .cols b {
+    font-weight: 600;
+    color: #55555c
+}
+
+#p1 .see,
+#p1 .avail {
+    font-weight: 600
+}
+
+/* MK logo: same strokes and proportions as the intro */
+nav .logo {
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    font-size: 0;
+    -webkit-text-stroke: 0;
+    padding: 0;
+    background: #0c0c0e url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-9 0 160 90' fill='none' stroke='white' stroke-width='15' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M10 75V15l30 35 30-35v60'/%3E%3Cpath d='M93 15v60M130 15L93 51M106 38.5L133 75'/%3E%3C/svg%3E") center/75% auto no-repeat
+}
+
+nav .brand {
+    gap: 10px
+}
+
+nav .brand strong {
+    font-weight: 600;
+    letter-spacing: -.01em;
+    -webkit-text-stroke: 0
+}
+
+@media (max-width:700px) {
+    .hero .hero-title {
+        top: 84px;
+        font-size: min(13vw, 6.6vh)
+    }
+
+    .hero .hero-title.right {
+        top: calc(84px + 2.1 * min(13vw, 6.6vh))
+    }
+
+    .intro-info {
+        top: calc(96px + 4.2 * min(13vw, 6.6vh));
+        width: 88%
+    }
+
+    .who {
+        font-size: 11px
+    }
+
+    .intro-info .tag {
+        white-space: normal;
+        font-size: 16px;
+        margin: 4px 0 8px;
+        padding-bottom: 8px
+    }
+
+    .cols {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 4px 10px;
+        font-size: 10px;
+        white-space: normal
+    }
+
+    .cols b {
+        font-size: 11px
+    }
+
+    .see {
+        font-size: 12px;
+        margin-top: 6px
+    }
+
+    .avail {
+        right: 4%;
+        bottom: 10px;
+        font-size: 11px
+    }
+}
+
+
+
+/* Header text bubbles in after the MK intro */
+#p1 .hero :is(.hero-title, .who, .tag, .cols>div, .see, .avail) {
+    animation: hero-bubble .7s var(--d) cubic-bezier(.3, 1.5, .5, 1) both;
+}
+
+#p1 .hero-title.left {
+    --d: 2.3s
+}
+
+#p1 .hero-title.right {
+    --d: 2.45s
+}
+
+#p1 .who {
+    --d: 2.6s
+}
+
+#p1 .tag {
+    --d: 2.75s
+}
+
+#p1 .cols>div:nth-child(1) {
+    --d: 2.9s
+}
+
+#p1 .cols>div:nth-child(2) {
+    --d: 3s
+}
+
+#p1 .cols>div:nth-child(3) {
+    --d: 3.1s
+}
+
+#p1 .cols>div:nth-child(4) {
+    --d: 3.2s
+}
+
+#p1 .see {
+    --d: 3.35s
+}
+
+#p1 .avail {
+    --d: 3.5s
+}
+
+@keyframes hero-bubble {
+    from {
+        opacity: 0;
+        scale: .6
+    }
+}
+
+@media (prefers-reduced-motion:reduce) {
+    #p1 .hero * {
+        animation: none !important
+    }
+}
+
+
+
+/* ------------------------------------------------------------------------------------------------------------- */
+
+
+
+/* Tall phones: more breathing room and readable text */
+@media (max-width:700px) and (min-height:820px) {
+    #p1 .hero .hero-title.right {
+        top: calc(146px + 2.1 * min(13vw, 6.6vh))
+    }
+
+    #p1 .intro-info {
+        top: calc(198px + 4.2 * min(13vw, 6.6vh))
+    }
+
+    #p1 .who {
+        font-size: 12.5px
+    }
+
+    #p1 .intro-info .tag {
+        font-size: 19px;
+        line-height: 1.38;
+        margin: 10px 0 14px;
+        padding-bottom: 14px
+    }
+
+    #p1 .cols {
+        gap: 12px 14px;
+        font-size: 11px
+    }
+
+    #p1 .cols b {
+        font-size: 12px
+    }
+
+    #p1 .see {
+        font-size: 13px;
+        margin-top: 8px
+    }
+}
+
+
+
+
+#motion .card{box-shadow:0 6px 14px #0000001a}

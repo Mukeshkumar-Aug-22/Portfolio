@@ -367,3 +367,43 @@ nav.hide:not(:focus-within){transform:translateY(-160%)}
 
 /* ← add here: change only this number for both lists */
 :root{--step:30vh}
+
+
+
+
+/* ------------------------------------------------------------------------------------------------------------ */
+
+
+
+
+/* New header */
+#p1{--u:min(calc(100vw / 1344),calc(100vh / 665));background:#f5f5f7}
+.hero{position:absolute;inset:0;z-index:5;pointer-events:none}
+.hero .hero-title{top:max(96px,calc(104*var(--u)));transform:none;width:auto;font-size:calc(92*var(--u));line-height:1.03;white-space:nowrap}
+.hero .hero-title.left{left:4.8%;text-align:left}
+.hero .hero-title.right{left:auto;right:5.4%;text-align:right}
+.intro-info{position:absolute;left:50%;top:calc(345*var(--u));transform:translateX(-50%);width:calc(660*var(--u))}
+.intro-info p{margin:0}
+.who{font-size:calc(14*var(--u));color:#66666e}.who b{color:#0c0c0e}.who i{font-style:normal;margin:0 calc(8*var(--u));color:#bbb}
+.intro-info .tag{margin:calc(8*var(--u)) 0 calc(12*var(--u));padding-bottom:calc(12*var(--u));border-bottom:1px solid #0005;font-size:calc(25*var(--u));font-weight:600;letter-spacing:-.02em;white-space:nowrap}
+.tag em{font-style:normal;font-weight:500;color:#55555e}
+.cols{display:flex;justify-content:space-between;gap:calc(10*var(--u));font-size:calc(11*var(--u));line-height:1.6;white-space:nowrap}.cols b{display:block;font-size:calc(12.5*var(--u))}
+.see{float:right;margin-top:calc(12*var(--u));font-size:calc(14*var(--u));border-bottom:1px solid;pointer-events:auto}
+.avail{position:absolute;right:5.5%;bottom:16px;background:#fff;border:1px solid #0001;border-radius:30px;padding:8px 16px;font-size:13px;line-height:20px}
+.avail::before{content:"● ";color:#14914f}
+
+/* Card glow and motion streak */
+#p1 .card{box-shadow:0 10px 26px color-mix(in srgb,var(--g) 45%,transparent)}
+#p1 .card::before{content:"";position:absolute;top:8%;bottom:8%;left:100%;width:70%;border-radius:40%;background:linear-gradient(90deg,var(--g),transparent);filter:blur(7px);opacity:var(--e,0);pointer-events:none}
+#p1 .card.lead::before{left:auto;right:100%;transform:scaleX(-1)}
+
+@media (max-width:700px){
+  .hero .hero-title{top:84px;font-size:min(13vw,6.6vh)}
+  .hero .hero-title.right{top:calc(84px + 2.1 * min(13vw,6.6vh))}
+  .intro-info{top:calc(96px + 4.2 * min(13vw,6.6vh));width:88%}
+  .who{font-size:11px}
+  .intro-info .tag{white-space:normal;font-size:16px;margin:4px 0 8px;padding-bottom:8px}
+  .cols{display:grid;grid-template-columns:1fr 1fr;gap:4px 10px;font-size:10px;white-space:normal}.cols b{font-size:11px}
+  .see{font-size:12px;margin-top:6px}
+  .avail{right:4%;bottom:10px;font-size:11px}
+}
