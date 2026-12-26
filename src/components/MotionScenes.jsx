@@ -2,8 +2,8 @@ import { AREAS } from '../data/areas';
 import useMotion from '../hooks/useMotion';
 import CardSet from './CardSet';
 import MotionSelect from './MotionSelect';
-import stackCards from './stackCards';
 import './Header.css';
+import TechCards from './TechCards';
 
 export default function MotionScenes() {
   const {
@@ -61,8 +61,10 @@ export default function MotionScenes() {
           </ul>
 
 
-          {/* <StackCards cardsRef={listCards} area={active} /> */}
-          <stackCards cardsRef={listCards} area={active} />
+          {/* <stackCards cardsRef={listCards} area={active} /> */}
+
+          <TechCards cardsRef={listCards} area={active} />
+
           <p className="stack">{AREAS[active].cards.join(' · ')}</p>
 
           <div className="controls">
