@@ -15,7 +15,7 @@ const Card = memo(function Card({ skill, index, cardsRef }) {
   );
 });
 
-export default function StackCards({ cardsRef, area }) {
+export default function stackCards({ cardsRef, area }) {
   const [cards, setCards] = useState(() => slotsFor(area));
 
   useEffect(() => {
