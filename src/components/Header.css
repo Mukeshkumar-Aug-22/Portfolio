@@ -375,3 +375,10 @@ nav .brand strong {
 
 
 #motion .card{box-shadow:0 6px 14px #0000001a}
+
+
+
+/* Centre the name line, sentence and resume link */
+#p1 .intro-info .who,
+#p1 .intro-info .tag{text-align:center;text-wrap:balance}
+#p1 .see{float:none;display:table;margin-left:auto;margin-right:auto}

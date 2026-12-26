@@ -22,7 +22,7 @@ export default function MotionScenes() {
             <h1 className="hero-title right">MERN Stack<br />Developer</h1>
             <div className="intro-info">
               <p className="who"><b>Mukeshkumar P</b><i>•</i>MERN Stack &amp; Frontend Developer</p>
-              <p className="tag">I build web apps <em>with live chat, smart price checks and clean interfaces.</em></p>
+              <p className="tag">I build fast, polished apps <em>and AI agents that do real work.</em></p>
               <div className="cols">
                 <div><b>⚛ Frontend</b>React, Redux, Tailwind, JavaScript</div>
                 <div><b>◎ Backend</b>Node.js, Express.js, REST APIs</div>
@@ -59,9 +59,6 @@ export default function MotionScenes() {
               </li>
             ))}
           </ul>
-
-
-          {/* <stackCards cardsRef={listCards} area={active} /> */}
 
           <TechCards cardsRef={listCards} area={active} />
 
