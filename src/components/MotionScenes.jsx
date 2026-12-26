@@ -2,7 +2,7 @@ import { AREAS } from '../data/areas';
 import useMotion from '../hooks/useMotion';
 import CardSet from './CardSet';
 import MotionSelect from './MotionSelect';
-import StackCards from './StackCards';
+import StackCards from './stackCards';
 import './Header.css';
 
 export default function MotionScenes() {
@@ -62,8 +62,6 @@ export default function MotionScenes() {
 
 
           <StackCards cardsRef={listCards} area={active} />
-          {/* <StackCards cardsRef={listCards} area={active} /> */}
-
           <p className="stack">{AREAS[active].cards.join(' · ')}</p>
 
           <div className="controls">
