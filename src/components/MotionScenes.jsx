@@ -2,7 +2,7 @@ import { AREAS } from '../data/areas';
 import useMotion from '../hooks/useMotion';
 import CardSet from './CardSet';
 import MotionSelect from './MotionSelect';
-import StackCards from './stackCards';
+import StackCards from './StackCards';
 import './Header.css';
 
 export default function MotionScenes() {
