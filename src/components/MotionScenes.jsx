@@ -5,6 +5,15 @@ import MotionSelect from './MotionSelect';
 import './Header.css';
 import TechCards from './TechCards';
 
+const ABOUT = [
+  'I build responsive interfaces with React and JavaScript, manage state with Redux and style them with Tailwind CSS and Bootstrap.',
+  'I write REST APIs with Node.js and Express, store data in MongoDB and protect sign-in with JWT.',
+  'I use Socket.io to deliver messages instantly, with Node.js on the server and MongoDB keeping the history.',
+  'I add AI features to web apps, such as summaries and recommendations, through the Gemini and OpenAI APIs.',
+  'I style interfaces with Material UI, Tailwind CSS and Bootstrap, and write my own layouts with HTML5 and CSS3.',
+  'I know the basics of how data travels: network types, web protocols, DNS, TCP and UDP.',
+];
+
 export default function MotionScenes() {
   const {
     heroCards, listCards, home, title, know, behind, motion,
@@ -50,7 +59,7 @@ export default function MotionScenes() {
         </div>
       </section>
 
-      <section className="scene" id="motion" ref={motion} style={{ height: 'calc(100vh + 5 * var(--step, 30vh))' }}>
+      <section className="scene" id="motion" ref={motion} style={{ height: 'calc(100vh + 6 * var(--step, 30vh))' }}>
         <div className="pin">
           <ul className="devs">
             {AREAS.map(({ name }, i) => (
@@ -62,7 +71,12 @@ export default function MotionScenes() {
 
           <TechCards cardsRef={listCards} area={active} />
 
-          <p className="stack">{AREAS[active].cards.join(' · ')}</p>
+          {/* <p className="stack">{AREAS[active].cards.join(' · ')}</p> */}
+
+          <div className="stack">
+  <p className="stack-desc">{ABOUT[active]}</p>
+  <p>{AREAS[active].cards.join(' · ')}</p>
+</div>
 
           <div className="controls">
             <button className="ctl" onClick={togglePause}>{pauseLabel}</button>

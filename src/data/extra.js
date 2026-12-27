@@ -16,6 +16,7 @@ const EXTRA = [
   ['FTP', 'M3 4h7l2 3h9v13H3z', '#f6c3d3', '#9b1f5c', 5],
   ['SMTP', 'M2 21l21-9L2 3v7l15 2-15 2z', '#6526dc', '#fff', 5],
   ['POP3', 'M11 2h2v9h4l-5 6-5-6h4zM3 14h2v5h14v-5h2v7H3z', '#ece9e2', '#111', 5],
+  ['Material UI', 'M3 4l9 6 9-6v14h-3v-8l-6 4-6-4v8H3z', '#0d1b2e', '#66b2ff', 0],
 ];
 
 export const ALL_SKILLS = [...SKILLS, ...EXTRA];

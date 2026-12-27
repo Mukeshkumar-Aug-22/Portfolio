@@ -5,6 +5,7 @@ export const AREAS = [
   { name: 'Backend Development', cards: ['Node.js', 'Express.js', 'MongoDB', 'REST APIs', 'JWT'] },
   { name: 'Real-time Apps', cards: ['Socket.io', 'Node.js', 'MongoDB'] },
   { name: 'AI Integration', cards: ['Gemini API', 'OpenAI API'] },
+    { name: 'UI & Styling', cards: ['Material UI', 'Tailwind CSS', 'Bootstrap', 'CSS3', 'HTML5'] },
   { name: 'Networking', cards: ['LAN', 'MAN', 'WAN', 'OSI Model', 'HTTP', 'HTTPS', 'DNS', 'TCP', 'UDP', 'FTP', 'SMTP', 'POP3'] },
 ];
 
