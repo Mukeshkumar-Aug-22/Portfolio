@@ -1,0 +1,16 @@
+.dr{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;gap:10px;padding:14px;box-sizing:border-box}
+.dr-picks{display:flex;gap:10px}
+.pj-scene .dr-picks button{width:46px;height:46px;border-radius:50%;background:#ffffff1f;font-size:22px;transition:transform .3s,background .3s}
+.pj-scene .dr-picks button[aria-pressed=true]{background:#fff;transform:scale(1.15)}
+.dr-stage{flex:1;min-height:0;width:100%;display:grid;place-items:center;container-type:size}
+.dr-radar{position:relative;width:min(100cqw,100cqh);aspect-ratio:1;border-radius:50%;background:repeating-radial-gradient(circle,#0000 0 15%,#a594ff40 15.5% 16%),#ffffff0a;border:1px solid #a594ff66}
+.dr-sweep{position:absolute;inset:0;border-radius:50%;background:conic-gradient(#0000 270deg,#8f7bffcc);animation:dr-spin 2.6s linear infinite}
+.dr-core{position:absolute;left:50%;top:50%;translate:-50% -50%;font-size:44px;filter:drop-shadow(0 0 18px #fff)}
+.pj-scene .dr-blip{position:absolute;translate:-50% -50%;min-width:76px;padding:6px 10px;border-radius:14px;background:#fff;color:#150c3d;font-size:15px;font-weight:800;animation:dr-pop .5s var(--d) cubic-bezier(.3,1.8,.5,1) both;transition:scale .25s}
+.dr-blip small{display:block;font-size:10px;font-weight:600;opacity:.65}
+.pj-scene .dr-blip.best{background:#ffd15c;box-shadow:0 0 0 5px #ffd15c55,0 0 28px #ffd15c}
+.pj-scene .dr-blip.on{scale:1.16;outline:3px solid #fff}
+.dr-result{margin:0;padding:8px 16px;border-radius:30px;background:#ffffff1a;font-size:14px;text-align:center}
+.dr-result b{color:#ffd15c}
+@keyframes dr-spin{to{rotate:360deg}}
+@keyframes dr-pop{from{opacity:0;scale:.2}}

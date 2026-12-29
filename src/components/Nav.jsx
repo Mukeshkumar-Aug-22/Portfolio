@@ -43,7 +43,7 @@ export default function Nav() {
           </a>
         ))}
       </span>
-      <a href="/Mukeshkumar_Resume.pdf" download className="resume">
+      <a href="/Mukeshkumar-P-Resume.pdf" download className="resume">
         <i className="dl">Download</i> Resume
         <svg viewBox="0 0 24 24" aria-hidden="true">
           <path d="M12 3v12m-5-5 5 5 5-5M5 21h14" />

@@ -38,7 +38,7 @@ export default function MotionScenes() {
                 <div><b>⛁ Database</b>MongoDB, MERN Stack</div>
                 <div><b>✧ Real-Time &amp; AI</b>Socket.io, Google Gemini API</div>
               </div>
-              <a className="see" href="/Mukeshkumar_Resume.pdf" download>See my resume ↘</a>
+              <a className="see" href="/Mukeshkumar-P-Resume.pdf" download>See my resume ↘</a>
             </div>
             <span className="avail">Available immediately</span>
           </div>

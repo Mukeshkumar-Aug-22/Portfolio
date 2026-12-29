@@ -114,16 +114,6 @@
     color: #14914f
 }
 
-/* 3D cards: lit face and a visible side edge */
-#p1 .card {
-    box-shadow: inset 18px 0 26px -16px #fff9, inset -20px 0 28px -16px #0005, 0 5px 0 -1px color-mix(in srgb, var(--g) 65%, #000), 0 14px 22px color-mix(in srgb, var(--g) 30%, transparent)
-}
-
-#p1 .card::before,
-#p1 .card::after {
-    transition: opacity .25s
-}
-
 /* Magical colour blur above and below the card */
 #p1 .card::before,
 #p1 .card::after {
@@ -269,8 +259,6 @@ nav .brand strong {
     }
 }
 
-
-
 /* Header text bubbles in after the MK intro */
 #p1 .hero :is(.hero-title, .who, .tag, .cols>div, .see, .avail) {
     animation: hero-bubble .7s var(--d) cubic-bezier(.3, 1.5, .5, 1) both;
@@ -329,12 +317,6 @@ nav .brand strong {
     }
 }
 
-
-
-/* ------------------------------------------------------------------------------------------------------------- */
-
-
-
 /* Tall phones: more breathing room and readable text */
 @media (max-width:700px) and (min-height:820px) {
     #p1 .hero .hero-title.right {
@@ -371,24 +353,12 @@ nav .brand strong {
     }
 }
 
-
-
-
 #motion .card{box-shadow:0 6px 14px #0000001a}
-
-
 
 /* Centre the name line, sentence and resume link */
 #p1 .intro-info .who,
 #p1 .intro-info .tag{text-align:center;text-wrap:balance}
 #p1 .see{float:none;display:table;margin-left:auto;margin-right:auto}
-
-
-
-
-
-
-
 
 /* Tech stack: bold list, selected title grows */
 #motion .devs{top:50%;translate:0 -50%;font-weight:700;font-size:clamp(30px,min(4.3vw,8vh),84px);line-height:1.38;letter-spacing:-.035em}
@@ -406,26 +376,6 @@ nav .brand strong {
   #motion .stack .stack-desc{font-size:13.5px}
 }
 
-
-
-
-
-/* Laptop: tech stack list fills the left half, top to bottom */
-@media (min-width:701px){
-  #motion .devs{
-    top:12vh;bottom:12vh;translate:none;
-    display:flex;flex-direction:column;justify-content:space-between;
-    font-size:min(4.8vw,11.5vh);line-height:1.15;
-  }
-  #motion .devs button{transform:scale(.92)}
-  #motion .devs .on button{transform:scale(1)}
-}
-
-
-
-
-
-
 /* Laptop: tight tech stack list that stays clear of the cards */
 @media (min-width:701px){
   #motion .devs{
@@ -436,10 +386,6 @@ nav .brand strong {
   #motion .devs button{transform:scale(.95)}
   #motion .devs .on button{transform:scale(1)}
 }
-
-
-
-
 
 /* Name and sentence start at the same left edge */
 #p1 .intro-info .who,
@@ -462,4 +408,65 @@ nav .brand strong {
 @media (max-width:700px) and (min-height:820px){
   #p1 .hero .hero-title.right{top:calc(116px + 2.1 * min(13vw,6.6vh))}
   #p1 .intro-info{top:calc(164px + 4.2 * min(13vw,6.6vh))}
+}
+
+/* One phone design: the iPhone 16 Pro Max layout (440 x 956), scaled to fit */
+@media (max-width:700px){
+  body #p1{--m:min(calc(100vw / 440),calc(100svh / 956));--top:max(74px,calc(76 * var(--m)))}
+
+  body #p1 .hero .hero-title{font-size:calc(57 * var(--m));line-height:1.03}
+  body #p1 .hero .hero-title.left{top:var(--top)}
+  body #p1 .hero .hero-title.right{top:calc(var(--top) + 160 * var(--m))}
+
+  body #p1 .intro-info{top:calc(var(--top) + 328 * var(--m));width:88%}
+  body #p1 .intro-info .who{font-size:calc(12.5 * var(--m))}
+  body #p1 .intro-info .tag{font-size:calc(19 * var(--m));line-height:1.38;margin:calc(10 * var(--m)) 0 calc(14 * var(--m));padding-bottom:calc(14 * var(--m))}
+  body #p1 .cols{gap:calc(12 * var(--m)) calc(14 * var(--m));font-size:calc(11 * var(--m))}
+  body #p1 .cols b{font-size:calc(12 * var(--m))}
+  body #p1 .see{font-size:calc(13 * var(--m));margin-top:calc(8 * var(--m))}
+}
+
+/* Narrow phones: keep "Download Resume" like the larger phones */
+@media (max-width:379px){
+  body nav .dl{display:inline}
+  body nav{padding-left:8px;padding-right:8px;gap:6px}
+  body nav .brand{gap:6px}
+  body nav .brand strong{font-size:12px}
+  body nav > .resume{font-size:11px;padding:6px 8px}
+}
+
+/* Smooth motion: solid card edge, no live blur, fading blocks on their own layer */
+#p1 .card{box-shadow:0 5px 0 -1px color-mix(in srgb,var(--g) 65%,#000)}
+#home.flying .card::before,#home.flying .card::after{display:none}
+.card{contain:layout style;backface-visibility:hidden;will-change:transform,opacity}
+.hero,.know,.behind{will-change:opacity}
+nav{backdrop-filter:none;-webkit-backdrop-filter:none;background:#fffffff5}
+
+
+
+
+/* Stop cards from spinning when switching lists */
+#motion .card {
+    animation: none !important;
+    rotate: none !important;
+    backface-visibility: visible;
+    transition: opacity 0.3s ease !important;
+}
+
+/* Prevent rotation inherited from card transforms */
+#motion .card * {
+    rotate: none !important;
+}
+
+
+
+
+/* Keep cards upright during list changes */
+#motion .card {
+    rotate: 0deg !important;
+    backface-visibility: hidden;
+    transform-style: flat;
+    transition:
+        transform 0.6s cubic-bezier(.22, 1, .36, 1),
+        opacity 0.3s ease !important;
 }

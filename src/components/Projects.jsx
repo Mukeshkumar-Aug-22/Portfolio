@@ -1,6 +1,7 @@
 import { PROJECTS } from '../data/content';
 import { ALL_SKILLS } from '../data/extra';
 import { Chat, Deal, Shop } from './ProjectArt';
+import DealRadar from './DealRadar';
 import { Icon } from './SkillFace';
 import './projects.css';
 
@@ -10,7 +11,8 @@ const LOCK = 'M7 10V7a5 5 0 0110 0v3h-2V7a3 3 0 00-6 0v3zM4 10h16v12H4z';
 const STAR = 'M12 2l3 7h7l-5.5 4.5L18.5 21 12 17l-6.5 4 2-7.5L2 9h7z';
 
 const META = {
-  deal: { kind: 'AI price comparison', Demo: Deal, icons: [BOLT, STAR, GRID] },
+  // deal: { kind: 'AI price comparison', Demo: Deal, icons: [BOLT, STAR, GRID] },
+  deal: { kind: 'AI price comparison', Demo: DealRadar, icons: [BOLT, STAR, GRID] },
   chat: { kind: 'Real-time', Demo: Chat, icons: [BOLT, LOCK, GRID] },
   shop: { kind: 'E-commerce', Demo: Shop, icons: [STAR, BOLT] },
 };

@@ -35,7 +35,7 @@ export default function Footer() {
           <small>Connect</small>
           <a href="https://www.linkedin.com/in/mukesh-kumar-143815368" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
           <a href="mailto:mukeshkumarmk2208@gmail.com">Email ↗</a>
-          <a href="/Mukeshkumar_Resume.pdf" download>Resume ↓</a>
+          <a href="/Mukeshkumar-P-Resume.pdf" download>Resume ↓</a>
         </div>
       </div>
 

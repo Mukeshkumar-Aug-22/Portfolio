@@ -1,0 +1,109 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R /Annots [7 0 R 8 0 R 9 0 R 10 0 R] >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 5879 >>
+stream
+BT /F2 27 Tf 0.09 0.17 0.24 rg 0.000 Tw 1 0 0 1 30 798 Tm (Mukeshkumar P) Tj ET
+BT /F2 14 Tf 0 0.39 0.34 rg 0.000 Tw 1 0 0 1 30 773 Tm (Frontend Developer | MERN Stack Developer) Tj ET
+BT /F1 11 Tf 0.09 0.17 0.24 rg 0.000 Tw 1 0 0 1 30 754 Tm (Coimbatore, India) Tj ET
+BT /F1 11 Tf 0.09 0.17 0.24 rg 0.000 Tw 1 0 0 1 125 754 Tm (|) Tj ET
+BT /F1 11 Tf 0 0.39 0.34 rg 0.000 Tw 1 0 0 1 138 754 Tm (+91 9965949405) Tj ET
+BT /F1 11 Tf 0.09 0.17 0.24 rg 0.000 Tw 1 0 0 1 232 754 Tm (|) Tj ET
+BT /F1 11 Tf 0 0.39 0.34 rg 0.000 Tw 1 0 0 1 245 754 Tm (mukeshkumarmk2208@gmail.com) Tj ET
+BT /F1 10 Tf 0 0.39 0.34 rg 0.000 Tw 1 0 0 1 30 737 Tm (linkedin.com/in/mukeshkumar-p-143815368) Tj ET
+BT /F1 10 Tf 0.09 0.17 0.24 rg 0.000 Tw 1 0 0 1 233.96 737 Tm (|) Tj ET
+BT /F1 10 Tf 0 0.39 0.34 rg 0.000 Tw 1 0 0 1 245.96 737 Tm (portfolio-eta-nine-8jw8ibcynx.vercel.app) Tj ET
+BT /F2 13 Tf 0 0.39 0.34 rg 0.000 Tw 1 0 0 1 30 712 Tm (PROFESSIONAL SUMMARY) Tj ET
+BT /F1 13 Tf 0.09 0.17 0.24 rg 3.094 Tw 1 0 0 1 30 694 Tm (Entry-level MERN Stack Developer experienced in building real-time applications, REST) Tj ET
+BT /F1 13 Tf 0.09 0.17 0.24 rg 2.636 Tw 1 0 0 1 30 675 Tm (APIs and responsive UIs with React and Node.js. Integrated the Google Gemini API for) Tj ET
+BT /F1 13 Tf 0.09 0.17 0.24 rg 0.000 Tw 1 0 0 1 30 656 Tm (AI-powered product comparisons across 10+ platforms. Seeking Frontend or MERN roles.) Tj ET
+BT /F2 13 Tf 0 0.39 0.34 rg 0.000 Tw 1 0 0 1 30 632 Tm (TECHNICAL SKILLS) Tj ET
+BT /F2 12 Tf 0.09 0.17 0.24 rg 0.000 Tw 1 0 0 1 30 614 Tm (Frontend:) Tj ET
+BT /F1 12 Tf 0.09 0.17 0.24 rg 0.000 Tw 1 0 0 1 97.4688 614 Tm (HTML5, CSS3, JavaScript \(ES6+\), React.js, Redux, Tailwind CSS, Bootstrap) Tj ET
+BT /F2 12 Tf 0.09 0.17 0.24 rg 0.000 Tw 1 0 0 1 30 594 Tm (Backend:) Tj ET
+BT /F1 12 Tf 0.09 0.17 0.24 rg 0.000 Tw 1 0 0 1 96.03023999999999 594 Tm (Node.js, Express.js, REST APIs) Tj ET
+BT /F2 12 Tf 0.09 0.17 0.24 rg 0.000 Tw 1 0 0 1 30 574 Tm (Database:) Tj ET
+BT /F1 12 Tf 0.09 0.17 0.24 rg 0.000 Tw 1 0 0 1 101.07168 574 Tm (MongoDB) Tj ET
+BT /F2 12 Tf 0.09 0.17 0.24 rg 0.000 Tw 1 0 0 1 30 554 Tm (Networking:) Tj ET
+BT /F1 12 Tf 0.09 0.17 0.24 rg 0.000 Tw 1 0 0 1 110.41584 554 Tm (OSI Model, TCP/IP, HTTP/HTTPS, DNS) Tj ET
+BT /F2 12 Tf 0.09 0.17 0.24 rg 0.000 Tw 1 0 0 1 30 534 Tm (Real-Time & AI:) Tj ET
+BT /F1 12 Tf 0.09 0.17 0.24 rg 0.000 Tw 1 0 0 1 133.45872 534 Tm (Socket.io, Google Gemini API, OpenAI API) Tj ET
+BT /F2 12 Tf 0.09 0.17 0.24 rg 0.000 Tw 1 0 0 1 30 514 Tm (Tools & Deployment:) Tj ET
+BT /F1 12 Tf 0.09 0.17 0.24 rg 0.000 Tw 1 0 0 1 162.28176000000002 514 Tm (Git, GitHub, Vercel, Render, Postman, GitHub Copilot, Cursor) Tj ET
+BT /F2 13 Tf 0 0.39 0.34 rg 0.000 Tw 1 0 0 1 30 489 Tm (PROJECTS) Tj ET
+BT /F2 13 Tf 0.09 0.17 0.24 rg 0.000 Tw 1 0 0 1 30 471 Tm (FlashDeal AI) Tj ET
+BT /F1 11.5 Tf 0.09 0.17 0.24 rg 0.000 Tw 1 0 0 1 30 453 Tm (Frontend: React.js, Tailwind CSS | Backend: Node.js, Express.js | Database: MongoDB) Tj ET
+BT /F1 13 Tf 0.09 0.17 0.24 rg 0.000 Tw 1 0 0 1 33 432 Tm (-) Tj ET
+BT /F1 13 Tf 0.09 0.17 0.24 rg 0.000 Tw 1 0 0 1 47 432 Tm (Aggregates product listings across 10+ platforms with latency under 300 ms.) Tj ET
+BT /F1 13 Tf 0.09 0.17 0.24 rg 0.000 Tw 1 0 0 1 33 410 Tm (-) Tj ET
+BT /F1 13 Tf 0.09 0.17 0.24 rg 0.000 Tw 1 0 0 1 47 410 Tm (Integrated Google Gemini API for product summaries and recommendations.) Tj ET
+BT /F1 13 Tf 0.09 0.17 0.24 rg 0.000 Tw 1 0 0 1 33 388 Tm (-) Tj ET
+BT /F1 13 Tf 0.09 0.17 0.24 rg 0.000 Tw 1 0 0 1 47 388 Tm (Caching made repeat searches 95% faster and reduced API costs by 70%.) Tj ET
+BT /F2 13 Tf 0.09 0.17 0.24 rg 0.000 Tw 1 0 0 1 30 358 Tm (Real-Time Chat Application) Tj ET
+BT /F1 11.5 Tf 0.09 0.17 0.24 rg 0.000 Tw 1 0 0 1 30 340 Tm (Frontend: React.js | Backend: Node.js, Express.js | Database/Tools: MongoDB, Socket.io, JWT) Tj ET
+BT /F1 13 Tf 0.09 0.17 0.24 rg 0.000 Tw 1 0 0 1 33 319 Tm (-) Tj ET
+BT /F1 13 Tf 0.09 0.17 0.24 rg 0.000 Tw 1 0 0 1 47 319 Tm (Built real-time messaging with Socket.io, achieving latency under 100 ms for 200+ users.) Tj ET
+BT /F1 13 Tf 0.09 0.17 0.24 rg 0.000 Tw 1 0 0 1 33 297 Tm (-) Tj ET
+BT /F1 13 Tf 0.09 0.17 0.24 rg 0.000 Tw 1 0 0 1 47 297 Tm (Implemented JWT authentication for protected sessions and chat data.) Tj ET
+BT /F1 13 Tf 0.09 0.17 0.24 rg 0.000 Tw 1 0 0 1 33 275 Tm (-) Tj ET
+BT /F1 13 Tf 0.09 0.17 0.24 rg 0.000 Tw 1 0 0 1 47 275 Tm (Enabled profile updates without page reloads using Socket.io events.) Tj ET
+BT /F2 13 Tf 0.09 0.17 0.24 rg 0.000 Tw 1 0 0 1 30 245 Tm (E-commerce Web Application) Tj ET
+BT /F1 11.5 Tf 0.09 0.17 0.24 rg 0.000 Tw 1 0 0 1 30 227 Tm (Frontend: React.js, JavaScript \(ES6+\), Tailwind CSS) Tj ET
+BT /F1 13 Tf 0.09 0.17 0.24 rg 0.000 Tw 1 0 0 1 33 206 Tm (-) Tj ET
+BT /F1 13 Tf 0.09 0.17 0.24 rg 0.000 Tw 1 0 0 1 47 206 Tm (Built dynamic product views with related product recommendations.) Tj ET
+BT /F1 13 Tf 0.09 0.17 0.24 rg 0.000 Tw 1 0 0 1 33 184 Tm (-) Tj ET
+BT /F1 13 Tf 0.09 0.17 0.24 rg 0.000 Tw 1 0 0 1 47 184 Tm (Implemented real-time price calculation for checkout.) Tj ET
+BT /F2 13 Tf 0 0.39 0.34 rg 0.000 Tw 1 0 0 1 30 155 Tm (EDUCATION) Tj ET
+BT /F2 12 Tf 0.09 0.17 0.24 rg 0.000 Tw 1 0 0 1 30 137 Tm (Bachelor of Science in Information Technology \(B.Sc IT\)) Tj ET
+BT /F1 10 Tf 0.09 0.17 0.24 rg 0.000 Tw 1 0 0 1 507 137 Tm (2022 - 2025) Tj ET
+BT /F1 11 Tf 0.09 0.17 0.24 rg 0.000 Tw 1 0 0 1 30 121 Tm (J.J. College of Arts and Science \(Autonomous\), Pudukkottai, Tamil Nadu) Tj ET
+BT /F1 11 Tf 0.09 0.17 0.24 rg 0.000 Tw 1 0 0 1 30 105 Tm (CGPA: 7.8 / 10) Tj ET
+BT /F2 13 Tf 0 0.39 0.34 rg 0.000 Tw 1 0 0 1 30 76 Tm (CERTIFICATIONS) Tj ET
+BT /F2 11 Tf 0.09 0.17 0.24 rg 0.000 Tw 1 0 0 1 30 58 Tm (Value Added Courses | J.J. College of Arts and Science \(Autonomous\)) Tj ET
+BT /F1 11 Tf 0.09 0.17 0.24 rg 0.000 Tw 1 0 0 1 30 42 Tm (JavaScript | HTML | Graphics and Animation) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Annot /Subtype /Link /Rect [138 752 220.874 765] /Border [0 0 0] /A << /S /URI /URI (tel:+919965949405) >> >>
+endobj
+8 0 obj
+<< /Type /Annot /Subtype /Link /Rect [245 752 414.477 765] /Border [0 0 0] /A << /S /URI /URI (mailto:mukeshkumarmk2208@gmail.com) >> >>
+endobj
+9 0 obj
+<< /Type /Annot /Subtype /Link /Rect [30 735 223.96 747] /Border [0 0 0] /A << /S /URI /URI (https://www.linkedin.com/in/mukeshkumar-p-143815368) >> >>
+endobj
+10 0 obj
+<< /Type /Annot /Subtype /Link /Rect [245.96 735 422.13 747] /Border [0 0 0] /A << /S /URI /URI (https://portfolio-eta-nine-8jw8ibcynx.vercel.app/) >> >>
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000286 00000 n 
+0000000356 00000 n 
+0000000431 00000 n 
+0000006362 00000 n 
+0000006497 00000 n 
+0000006649 00000 n 
+0000006816 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R >>
+startxref
+6986
+%%EOF
